@@ -14,7 +14,7 @@ height: 0 auto;
 max-width: 100%;}
 
 /*断行*/
-p {text-wrap: wrap; text-indent: 1em;}
+p {text-wrap: wrap; padding-left:1em}
 
 /*最上面那一塊*/
 .header {
