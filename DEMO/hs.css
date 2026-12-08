@@ -14,7 +14,7 @@ height: 0 auto;
 max-width: 100%;}
 
 /*断行*/
-p {text-wrap: wrap; padding-left:1em}
+p {text-wrap: wrap;}
 
 /*最上面那一塊*/
 .header {
@@ -74,4 +74,4 @@ div.log-outer {
   box-sizing: border-box;
 }
 
-.Juno {color: #ff0000; text-align: left;}
+.Juno {color: #ff0000; text-align: left; padding-left:1em}
