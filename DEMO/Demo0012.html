@@ -14,7 +14,7 @@
     <div class="body-inner">
       <div class="pagename"> <p>Juno：打開Pesterchum。</p>
       </div>
-        <img src="https://raw.githubusercontent.com/DumpsterFireSession/DumpsterFireSession/refs/heads/main/GIF/NoOneIsOnline.gif">
+        <img id="once-gif" src="https://raw.githubusercontent.com/DumpsterFireSession/DumpsterFireSession/refs/heads/main/GIF/NoOneIsOnline.gif">
         <div class= context>
           <div class="narration">
             <p>嗯，好吧。看來大家都還有自己的事情要忙。</p>
@@ -22,4 +22,12 @@
             <div class="next"> <p><a href="https://dumpsterfiresession.github.io/DumpsterFireSession/">首頁</a> | <a href="Demo0001.html">重新開始</a> | <a href="Demo0011.html">上一頁</a></p>
         </div>
   </div>
+
+            <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const gif = document.getElementById("once-gif");
+    const baseSrc = gif.src.split("?")[0];
+    gif.src = `${baseSrc}?t=${Date.now()}`;
+  });
+</script>
 </div>
