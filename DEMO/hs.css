@@ -14,7 +14,7 @@ height: 0 auto;
 max-width: 100%;}
 
 /*断行*/
-p {text-wrap: wrap;}
+p {text-wrap: wrap; text-indent: 1em;}
 
 /*最上面那一塊*/
 .header {
@@ -67,3 +67,11 @@ text-align: center;}
 /*其實是首頁和上一頁*/
 .next {
 font-size: 15px;}
+
+div.log-outer {
+  border: 1px dashed gray;
+  padding: 1px 0;
+  box-sizing: border-box;
+}
+
+.Juno {color: #ff0000; text-align: left;}
